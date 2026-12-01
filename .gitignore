@@ -1,4 +1,5 @@
 _build/
+dist/
 node_modules/
 feeds/
 .DS_Store
