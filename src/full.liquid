@@ -1,0 +1,23 @@
+<div class="layout layout--col layout--top">
+  {% if stories.size > 0 %}
+    <div class="list" data-overflow="true">
+      {% for s in stories %}
+        <div class="item">
+          <div class="meta"></div>
+          <div class="content">
+            <span class="title" data-clamp="2">{% if s.live %}LIVE: {% endif %}{{ s.title }}</span>
+            <span class="description" data-clamp="{% if forloop.first %}2{% else %}1{% endif %}">{{ s.summary }}</span>
+            <span class="label label--small">{{ s.section }} · {{ s.age }}</span>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  {% else %}
+    <span class="description">{{ error | default: "No stories right now" }}</span>
+  {% endif %}
+</div>
+
+<div class="title_bar">
+  <span class="title">NYT</span>
+  <span class="instance">Top stories · {{ updated }}</span>
+</div>

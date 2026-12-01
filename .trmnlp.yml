@@ -1,0 +1,6 @@
+---
+watch:
+  - src
+  - .trmnlp.yml
+time_zone: America/New_York
+transform_runtime: enabled

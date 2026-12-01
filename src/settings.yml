@@ -1,0 +1,14 @@
+---
+name: NYT Top Stories
+strategy: polling
+# The Serverless script (transform.js) fetches and ranks the feed itself;
+# polling the same feed is what makes TRMNL run it on every refresh, and the
+# parsed copy is its fallback if its own fetch fails.
+polling_verb: get
+polling_url: https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+polling_headers: ''
+refresh_interval: 15
+no_screen_padding: 'no'
+dark_mode: 'no'
+static_data: ''
+custom_fields: []

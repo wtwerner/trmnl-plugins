@@ -1,0 +1,14 @@
+{
+  "name": "trmnl-nyt",
+  "version": "1.0.0",
+  "description": "TRMNL private plugin: the biggest NYT stories, one line per event, no analysis or duplicates.",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "replay": "node scripts/replay-feeds.js feeds/*.xml"
+  }
+}
